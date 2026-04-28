@@ -1,0 +1,16 @@
+# config/default.yaml
+# Static, non-secret configuration values.
+# Secret values (API keys, passwords) MUST live in .env — never here.
+
+app:
+  pagination_limit: 50
+  max_retries: 3
+  retry_delay_seconds: 1.0
+
+logging:
+  format: json          # json | console
+  include_caller: true
+
+cache:
+  ttl_seconds: 300
+  max_size: 1000
